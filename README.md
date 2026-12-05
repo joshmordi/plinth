@@ -22,6 +22,26 @@ We built it as a team over one semester. The design started in Figma, and we cha
 
 [▶ Watch the 1-minute demo](docs/media/demo.mp4): library, playback, YouTube import, tag editing, smart playlists and lyrics.
 
+## My role
+
+I worked on research, design and the front end (GitHub: [@joshmordi](https://github.com/joshmordi)).
+
+- **Research:** scraped and analyzed 11,541 Google Play reviews of 20 music player apps and 1,645 Hacker News and Lemmy posts, using MALLET topic modeling and VADER sentiment, and audited 15 design features in each app
+- **Design:** built the low-fidelity Figma prototype (9 screens, one per planned feature) and five alternate designs for organizing files
+- **User studies:** turned the User Study 3 session notes into a list of design updates, each backed by participant quotes
+- **Front end:** built the front page layout, the light/dark switch, and the User Study 3 UI changes (YouTube bar styling, tooltips, library labels)
+
+## Research and user studies
+
+Each main design decision came from research with users.
+
+| Step | What we did | What it changed |
+|---|---|---|
+| App research | 11,541 Google Play reviews of 20 music apps and 1,645 forum posts, analyzed with MALLET topic modeling and VADER sentiment | No ads, no account, works offline; tested shuffle and queue code; a sidebar library with a player bar at the bottom |
+| Prototype | 9 low-fidelity Figma screens, plus 5 designs for organizing files | The features and screens to test |
+| User Study 2 | Online survey of 16 mock-ups, 27 participants | Bottom bar with standard controls, queue popover, favorite button, mini player |
+| User Study 3 | 7 participants in 5 timed think-aloud sessions with the working app | Always-visible YouTube bar, tooltips with shortcut keys, empty-queue hint, mini player minimize button, first-run steps |
+
 ## Features
 
 ### Library that keeps up with your folder
@@ -134,7 +154,7 @@ Some decisions:
 |---|---|
 | **[@christufur](https://github.com/christufur)** | Project lead. Library and metadata view, persistent play queue, playlists and smart playlists, player bar, Figma-to-app restyle, mini player, Now Playing screen, gapless playback, media keys, tag editor, lyrics and cover art, folder watcher, fixes from the user studies |
 | **Jason Pena** ([@awkless](https://github.com/awkless)) | YouTube audio stripping back end (yt-dlp), CI workflow for macOS, Linux and Windows, installation docs |
-| **Josh** ([@joshmordi](https://github.com/joshmordi)) | Front page wireframe layout (sidebar, list header, player bar), light/dark theme switch, survey 3 UI changes (YouTube styling, tooltips, library labels) |
+| **Josh** ([@joshmordi](https://github.com/joshmordi)) | Google Play review research and forum scrape (MALLET topic modeling, VADER sentiment), app audit, low-fidelity Figma prototype and file-organizing designs, User Study 3 design updates, front page layout, light/dark theme switch, User Study 3 UI changes (YouTube styling, tooltips, library labels) |
 
 All work went through pull requests, with review and CI on each one. See the [closed PRs](https://github.com/christufur/plinth/pulls?q=is%3Apr+is%3Aclosed) for the history.
 
